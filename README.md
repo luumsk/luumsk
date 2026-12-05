@@ -29,8 +29,8 @@ class Researcher:
     ])
 
     publications: dict[str, str | int] = field(default_factory=lambda: {
-        "Total": 13,
-        "Q1 Journals": 2,
+        "Total": 14,
+        "Q1 Journals": 3,
         "Q2 Journals": 1,
         "CORE A*/A Conferences": 2,
     })
